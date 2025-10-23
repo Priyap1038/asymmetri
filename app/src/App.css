@@ -1,0 +1,306 @@
+/* .App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.main{
+  margin:center;
+  align-self: center;
+}
+
+.text-red {
+  color: red;
+  border-color: red;
+  border-radius: 5px;
+  margin: 10px;
+  width: 400px;
+  height: 25px;
+}
+
+
+.text-green {
+  text-decoration: none;
+  color: green;
+  border-color: green;
+  border-radius: 5px;
+  margin: 10px;
+    width: 400px;
+  height: 25px;
+}
+
+.text-blue {
+  color: blue;
+  border-color: blue;
+  border-radius: 5px;
+  margin: 10px;
+    width: 400px;
+  height: 25px;
+}
+
+
+.text-purple {
+  color: purple;
+  border-color: purple;
+  border-radius: 5px;
+  margin: 10px;
+    width: 400px;
+  height: 25px;
+}
+
+.flow-green{
+  margin: 10px;
+  width: 400px;
+  height: 25px;
+  background: #2A7B9B;
+  background: linear-gradient(90deg,rgba(42, 123, 155, 1) 0%, rgba(87, 199, 133, 1) 50%, rgba(237, 221, 83, 1) 100%)
+}
+
+
+.flow-red{
+  margin: 10px;
+  width: 400px;
+  height: 25px;
+ background: #833AB4;
+background: linear-gradient(90deg,rgba(131, 58, 180, 1) 0%, rgba(253, 29, 29, 1) 0%, rgba(252, 176, 69, 1) 100%);
+}
+
+
+.flow-blue{
+  margin: 10px;
+  width: 400px;
+  height: 25px;
+ background: #020024;
+background: linear-gradient(90deg, rgba(2, 0, 36, 1) 0%, rgba(9, 9, 121, 1) 0%, rgba(0, 212, 255, 1) 100%)}
+
+
+.flow-purple{
+  margin: 10px;
+  width: 400px;
+  height: 25px;
+  background: #020024;
+background: linear-gradient(90deg, rgba(2, 0, 36, 1) 0%, rgba(97, 9, 121, 1) 0%, rgba(162, 0, 255, 1) 100%);
+} */
+
+.App {
+  width: 100%;
+  padding: 2%;
+}
+
+.main {
+  width: 30%;
+  margin: auto;
+}
+.asymmetri {
+  margin: 5%;
+  padding: 1%;
+  border-radius: 20px;
+  background-color: black;
+
+  h1 {
+    text-align: center;
+    color: white;
+    font-style: oblique;
+  }
+}
+
+.select {
+  margin: 5%;
+  height: 50px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+
+  select {
+    background-color: rgb(233, 231, 231);
+    width: 70%;
+    text-align: center;
+    border: none;
+  }
+
+  option{
+    font-size: large;
+  }
+}
+
+.range {
+  width: 100%;
+  margin: auto;
+  margin-bottom: 20px;
+
+  input {
+  -webkit-appearance: none;
+  width: 100%;
+  height: 8px;
+  border-radius: 5px;
+  outline: none;
+  }
+
+  input:hover {
+    opacity: 1;
+  }
+
+  input::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  cursor: pointer;
+  }
+
+  input::-moz-range-thumb {
+    width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  cursor: pointer;
+  }
+}
+
+@keyframes fillReset {
+  0% {
+    transform: translateX(0%); /* start from right outside */
+  }
+  100% {
+    transform: translateX(100%); 
+  }
+}
+
+@keyframes fillReverse {
+  0% {
+    transform: translateX(100%); /* start from right outside */
+  }
+  100% {
+    transform: translateX(0%); 
+  }
+}
+
+.trans{
+          margin: "10%";
+          width: "100%";
+          height: "100px";
+}
+
+.toggle-container {
+  width: 60px;
+  height: 30px;
+  border-radius: 15px;
+  background-color: #ccc; /* off state color */
+  position: relative;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.toggle-container:hover {
+  opacity: 0.8;
+}
+
+.toggle-circle {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background-color: white;
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  transition: left 0.3s;
+}
+
+.toggle-circle.on {
+  left: 32px; /* moves to right */
+}
+
+/* .toggle-container.on {
+  background-color: #1d9521; 
+} */
+
+
+.reverse{
+  padding: 0,10px,0,10px;
+  align-items: center;
+  justify-content: center;
+  margin: auto;
+  margin: 5%;
+  width:80% ;
+  display: flex;
+  justify-content:space-between;
+  label{
+    font-size: larger;
+  }
+}
+
+
+.floating{
+  padding: 2%;
+  position: relative;
+  width: 70%;
+  margin: 10%;
+  border-radius: 15px;
+
+
+  input {
+  width: 90%;
+  padding: 12px 10px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  outline: none;
+  border: none;
+  overflow: hidden;
+}
+
+label {
+  position: absolute;
+  left: 10px;
+  top: 12px;
+  color: #999;
+  font-size: 16px;
+  pointer-events: none;
+  transition: all 0.3s ease;
+  background-color: white;
+  
+  padding: 0 4px;
+}
+
+}
+
+.floating input:focus + label,
+.floating label.active {
+  top: -8px;
+  left: 8px;
+  font-size: 16px;
+  color: #4CAF50;
+}
